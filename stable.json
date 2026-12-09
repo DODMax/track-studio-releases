@@ -1,14 +1,14 @@
 {
-  "version": "1.4.0",
-  "pub_date": "2026-11-26T18:37:43Z",
-  "notes": "- Send to rekordbox puts tracks straight into your playlists \u2014 no xml import, no dragging. It waits while rekordbox is open (or quits, pushes and reopens it for you), backs up first and checks every playlist after\n- Search your whole library from one box, and search inside any Incoming view, which now keeps your place when you leave\n- Sort the Downloads inbox, and paste a list of links to see what you already own before a download gate\n- Connect Claude Code or Codex to your library: search, gigs, similar tracks and crates\n- Sharper matching: a store's mix name or an accent no longer hides a track you own, and a rekordbox reload no longer loses re-imported tracks\n- \"What next\" never offers the same record twice, or the track you're on\n- Exports carry every tag rekordbox shows: album, genre, year, label, comments\n",
-  "commit": "d4900d3399ab957c862e1a2699afd1c4045cbfcd",
+  "version": "1.5.1",
+  "pub_date": "2026-12-09T18:17:34Z",
+  "notes": "- Soulseek: get a track Beatport can't sell you. Pick the version you want and it finds a copy that downloads; FLACs arrive as AAC 320. From Acquire, any Beatport result or a synced playlist's row (log in under Settings \u2192 Soulseek: it sets itself up the first time)\n- Your agent can now bring a track all the way in: search Beatport, download it into the right playlist, file it, send it to rekordbox and analyze it\n- A calmer pushes dialog: one status chip, what's waiting, what landed, and the details behind a chevron\n- Rekordbox backups now keep one from each day you pushed, not just the last ten\n- Fixed: some downloads read with no artist or title, so a synced playlist couldn't match them\n",
+  "commit": "92a58d7f61814d6da173c8aa3fc8aea13819499a",
   "platforms": {
     "darwin": {
-      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.4.0.zip",
-      "sha256": "2c8b5e67a44e2c9db253d2c57421ec153a53dd40e36db994697b9b749f54c2db",
-      "size": 547195,
-      "signature": "Gw9NLuu1NUvxl3TnVKz5/JJShyw2dyYGxrJl2wKzVW1+2uIBFbPsi+QIcCeCYKLF58eHzgjXwP39iQ6wYz9fAQ=="
+      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.5.1.zip",
+      "sha256": "354a18bd25ffa4e03b3c680d84c893b6224be818814f3bd2981b3082abf18cf0",
+      "size": 598922,
+      "signature": "42HG2B3FM9HkslJI4q4ic/bGRqjjQhqBkZOmDmZF6CnVeEgTk4F8pxL/XS+VdMVTzL8J7RzUIyqI3/3LIhVoAQ=="
     }
   }
 }

@@ -1,14 +1,14 @@
 {
-  "version": "1.5.1",
-  "pub_date": "2026-12-09T18:17:34Z",
-  "notes": "- Soulseek: get a track Beatport can't sell you. Pick the version you want and it finds a copy that downloads; FLACs arrive as AAC 320. From Acquire, any Beatport result or a synced playlist's row (log in under Settings \u2192 Soulseek: it sets itself up the first time)\n- Your agent can now bring a track all the way in: search Beatport, download it into the right playlist, file it, send it to rekordbox and analyze it\n- A calmer pushes dialog: one status chip, what's waiting, what landed, and the details behind a chevron\n- Rekordbox backups now keep one from each day you pushed, not just the last ten\n- Fixed: some downloads read with no artist or title, so a synced playlist couldn't match them\n",
-  "commit": "92a58d7f61814d6da173c8aa3fc8aea13819499a",
+  "version": "1.6.0",
+  "pub_date": "2026-12-24T07:39:49Z",
+  "notes": "- Your order, on Spotify too: push rekordbox's playlist order back to a synced Spotify playlist, from its \u22ee menu. No track is lost and every \"date added\" stays (press Reconnect Spotify the first time)\n- Synced playlists always open, even when Spotify's sign-in has run out or you're offline, and Send can create a playlist rekordbox doesn't have yet\n- Tracks Beatport can't sell you are remembered: \"Get\" skips them, their rows say \"not on Beatport\", and download counts add up\n- Send says what order it will use, \"Send 2 to rekordbox | in Spotify order\", right on the button\n- Incoming has a sortable Added column, and the app opens there\n- Fixed: a track you filed in a synced playlist that Spotify's doesn't have now shows up there and gets sent, and one the playlist already holds is never sent twice\n- Fixed: Soulseek signs out when idle and no longer passes along other people's searches, which could fill gigabytes of log\n- Fixed: tracks sent to rekordbox now get every field it fills in itself, and your next Send repairs the earlier ones\n",
+  "commit": "04439e7dc219e31a80f89a5af47f094abcb12ea3",
   "platforms": {
     "darwin": {
-      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.5.1.zip",
-      "sha256": "354a18bd25ffa4e03b3c680d84c893b6224be818814f3bd2981b3082abf18cf0",
-      "size": 598922,
-      "signature": "42HG2B3FM9HkslJI4q4ic/bGRqjjQhqBkZOmDmZF6CnVeEgTk4F8pxL/XS+VdMVTzL8J7RzUIyqI3/3LIhVoAQ=="
+      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.6.0.zip",
+      "sha256": "70d92156a951e2d0c35e11317e2e8701ff5cf71d4e10f11c7c309107cf9ef40c",
+      "size": 632072,
+      "signature": "58iIDxDBQs1LuaG3W1oEYKDYDJCmSFqh5Apf92UJwR+JCSXHse6mwHYWA4GlQsJ/fqHmMc8HWSTdxp/2Bd4RAQ=="
     }
   }
 }

@@ -1,14 +1,14 @@
 {
-  "version": "1.6.0",
-  "pub_date": "2026-12-24T07:39:49Z",
-  "notes": "- Your order, on Spotify too: push rekordbox's playlist order back to a synced Spotify playlist, from its \u22ee menu. No track is lost and every \"date added\" stays (press Reconnect Spotify the first time)\n- Synced playlists always open, even when Spotify's sign-in has run out or you're offline, and Send can create a playlist rekordbox doesn't have yet\n- Tracks Beatport can't sell you are remembered: \"Get\" skips them, their rows say \"not on Beatport\", and download counts add up\n- Send says what order it will use, \"Send 2 to rekordbox | in Spotify order\", right on the button\n- Incoming has a sortable Added column, and the app opens there\n- Fixed: a track you filed in a synced playlist that Spotify's doesn't have now shows up there and gets sent, and one the playlist already holds is never sent twice\n- Fixed: Soulseek signs out when idle and no longer passes along other people's searches, which could fill gigabytes of log\n- Fixed: tracks sent to rekordbox now get every field it fills in itself, and your next Send repairs the earlier ones\n",
-  "commit": "04439e7dc219e31a80f89a5af47f094abcb12ea3",
+  "version": "1.7.0",
+  "pub_date": "2026-12-29T17:25:24Z",
+  "notes": "- Your playlists, anywhere: press Connect with Google in Settings, and your own Claude can work on them from your phone. Ask what's in one, what would fit, or what you played last time. Your music files stay on your Mac\n- Claude can change them too: start a playlist, add, move, reorder, undo. It's in your Library when you open Track Studio, and one Send puts it in rekordbox\n- A track you don't own yet downloads by itself and slots into its place\n- See your playlists in a browser on Setline, listen, and start a set from one\n- Changed the same playlist in rekordbox meanwhile? Both changes are kept\n- Playlists list their tracks in playlist order, and one button at the top holds everything on its way to rekordbox\n- Fixed: a download that breaks off no longer leaves half a track behind, and trying again really downloads it again\n- Fixed: tracks you already fetched stop coming back as missing, and an unsure Beatport match asks you instead of guessing\n- Fixed: rekordbox's own empty \"CUE Analysis Playlist\" no longer shows up among yours\n",
+  "commit": "d8ba3cac873139910d7bb89ac487b34252616d2a",
   "platforms": {
     "darwin": {
-      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.6.0.zip",
-      "sha256": "70d92156a951e2d0c35e11317e2e8701ff5cf71d4e10f11c7c309107cf9ef40c",
-      "size": 632072,
-      "signature": "58iIDxDBQs1LuaG3W1oEYKDYDJCmSFqh5Apf92UJwR+JCSXHse6mwHYWA4GlQsJ/fqHmMc8HWSTdxp/2Bd4RAQ=="
+      "url": "https://raw.githubusercontent.com/DODMax/track-studio-releases/main/releases/track-studio-1.7.0.zip",
+      "sha256": "dd22380574b2cf201a241b9612ea27326a3db26e2dfc8eaae262b9d370403493",
+      "size": 699307,
+      "signature": "QKlRE3JtsPobp8HPRChkpMwWLl6jq0MgBsumBtnYaZujkgZEHZpx9Xxs4F+z/PSNI6DURfO+kqNdum8gU/7sAQ=="
     }
   }
 }

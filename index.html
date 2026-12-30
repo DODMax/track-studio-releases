@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track Studio for rekordbox</title>
+<meta name="description" content="A Mac app that finds the tracks missing from your playlists and puts them in rekordbox.">
+<meta name="color-scheme" content="dark">
+<style>
+:root { --bg:#0e0f13; --card:#16181d; --line:#262a32; --ink:#e8eaef; --soft:#a9b0bc; --hot:#ff7a1a; --go:#2dd4bf; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif; }
+main { max-width:1040px; margin:0 auto; padding:72px 24px 96px; }
+.name { color:var(--hot); font-weight:700; font-size:18px; margin:0 0 28px; }
+h1 { font-size:clamp(32px, 5.2vw, 52px); line-height:1.1; letter-spacing:-.02em; margin:0 0 18px; max-width:16ch; text-wrap:balance; }
+.lead { color:var(--soft); font-size:20px; max-width:56ch; margin:0 0 32px; }
+.get { display:inline-block; background:var(--hot); color:#0e0f13; font-weight:650; text-decoration:none; padding:15px 26px; border-radius:10px; }
+.get:hover { background:#ff8f3d; } a:focus-visible, summary:focus-visible { outline:3px solid var(--go); outline-offset:3px; border-radius:6px; }
+.small { color:var(--soft); font-size:14px; margin:14px 0 0; }
+h2 { font-size:24px; letter-spacing:-.01em; margin:88px 0 22px; }
+.three { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:32px 24px; }
+.three h3 { font-size:18px; margin:18px 0 4px; } .three p { margin:0; color:var(--soft); font-size:16px; }
+.pic { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; height:254px; overflow:hidden; font-size:13px; }
+.pic .h { color:var(--soft); font-size:12px; margin:0 2px 8px; display:flex; justify-content:space-between; }
+.t { display:flex; align-items:center; gap:10px; padding:8px 6px; border-top:1px solid var(--line); }
+.t div { flex:1; min-width:0; line-height:1.3; } .t b { font-weight:550; display:block; } .t span { color:var(--soft); }
+.dot { width:24px; height:24px; border-radius:50%; border:1px solid #3d434e; flex:none; display:grid; place-items:center; color:var(--hot); font-size:9px; }
+.tag { font-size:12px; border-radius:5px; padding:3px 7px; white-space:nowrap; background:#2a2f39; color:var(--ink); }
+.pic .tag { color:var(--ink); } .pic .tag.new { background:rgba(255,122,26,.18); color:#ffab6e; } .pic .tag.ok { background:rgba(45,212,191,.16); color:#6ee7d8; }
+.pic .key { width:36px; text-align:center; font:600 12px/1.2 ui-monospace,Menlo,monospace; padding:4px 0; border-radius:5px; color:#0e0f13; }
+.pic .big { font-size:14px; background:var(--hot); color:#0e0f13; font-weight:600; border-radius:8px; padding:9px 14px; text-align:center; margin:12px 4px 10px; }
+.need { columns:2 300px; column-gap:40px; padding:0; margin:0; list-style:none; } .need li { break-inside:avoid; padding:0 0 14px; } .need span { color:var(--soft); display:block; font-size:15px; }
+ol { padding-left:22px; margin:0; } ol li { padding:0 0 12px 6px; } ol li::marker { color:var(--hot); font-weight:650; }
+code { font:14px ui-monospace,Menlo,monospace; background:#1e2229; border-radius:5px; padding:2px 6px; }
+details { margin-top:18px; color:var(--soft); } summary { cursor:pointer; color:var(--ink); } footer { margin-top:80px; color:var(--soft); font-size:14px; }
+a { color:var(--go); }
+</style>
+</head>
+<body>
+<main>
+<p class="name">Track Studio</p>
+<h1>Get missing tracks into your rekordbox playlists</h1>
+<p class="lead">A Mac app that shows which tracks are missing from your Spotify playlists, gets them, and adds them to the right rekordbox playlist.</p>
+<a class="get" id="get" href="https://github.com/DODMax/track-studio-releases/tree/main/releases">Download for Mac</a>
+<p class="small" id="which">Free. For Macs with Apple silicon.</p>
+
+<h2>What it does</h2>
+<section class="three">
+  <div>
+    <div class="pic" aria-hidden="true">
+      <p class="h"><span>Warm-up, from Spotify</span><span>3 missing</span></p>
+      <div class="t"><i class="dot">▶</i><div><b>Paper Lanterns</b><span>Ivo Marsh</span></div><span class="tag new">missing</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Night Ferry (Extended Mix)</b><span>Lowtide</span></div><span class="tag new">missing</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Slow Harbour</b><span>Ada Venn</span></div><span class="tag ok">have it</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Copper Sky</b><span>Tessel</span></div><span class="tag new">missing</span></div>
+    </div>
+    <h3>1. Get</h3>
+    <p>Follow a Spotify playlist and download what rekordbox's is missing. Or search Beatport, or paste a link.</p>
+  </div>
+  <div>
+    <div class="pic" aria-hidden="true">
+      <p class="h"><span>Send to rekordbox</span><span>1 playlist</span></p>
+      <div class="t"><div><b>Warm-up</b><span>+3 tracks</span></div><span class="tag">ready</span></div>
+      <p class="big">Close rekordbox and finish</p>
+      <div class="t"><div><b>Your library is backed up first</b><span>You can undo until you open rekordbox</span></div><span class="tag ok">safe</span></div>
+    </div>
+    <h3>2. Send</h3>
+    <p>Your rekordbox playlists update by themselves. Nothing to import and nothing to drag over.</p>
+  </div>
+  <div>
+    <div class="pic" aria-hidden="true">
+      <p class="h"><span>Warm-up</span><span>4 tracks, 26 min</span></p>
+      <div class="t"><i class="dot">▶</i><div><b>Paper Lanterns</b><span>Ivo Marsh</span></div><span class="key" style="background:#6fae2b">4A</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Slow Harbour</b><span>Ada Venn</span></div><span class="key" style="background:#6fae2b">4A</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Night Ferry (Extended Mix)</b><span>Lowtide</span></div><span class="key" style="background:#35b84a">5A</span></div>
+      <div class="t"><i class="dot">▶</i><div><b>Copper Sky</b><span>Tessel</span></div><span class="key" style="background:#2fb98a">6A</span></div>
+    </div>
+    <h3>And arrange your playlists</h3>
+    <p>Drag tracks to reorder them, see which keys mix, and get suggestions that sound alike.</p>
+  </div>
+</section>
+
+<h2>What you need</h2>
+<ul class="need">
+  <li>A Mac with Apple silicon<span>M1 or later</span></li>
+  <li>rekordbox 6 or 7<span>With your music in it</span></li>
+  <li>A Beatport subscription that includes downloads<span>Only to download from Beatport</span></li>
+  <li>A Spotify account<span>Only to follow Spotify playlists</span></li>
+</ul>
+
+<h2>Install it</h2>
+<ol>
+  <li>Download it and double-click the zip. Move the folder somewhere it can stay, such as Documents.</li>
+  <li>Open <b>Terminal</b> (press ⌘Space and type its name). Type <code>bash</code> and a space, drag <code>install.sh</code> from the folder into the window, and press Return.</li>
+  <li>When it says Done, press ⌘Space, type <b>Track Studio</b> and press Return.</li>
+</ol>
+<p class="small">The install downloads a few hundred MB and can take several minutes. If it asks for the Command Line Tools, run <code>xcode-select --install</code>, then start step 2 again.</p>
+<details><summary>What it does to your rekordbox</summary>
+<p>It reads your library, and writes to it only when you press Send, with rekordbox closed. Each time, it makes a backup, checks the result, and puts the backup back if anything is wrong.</p></details>
+<footer>Track Studio isn't made by or connected to AlphaTheta, Beatport or Spotify.</footer>
+</main>
+<script>
+// The newest version, from the same file the app looks at for updates.
+fetch('stable.json', {cache: 'no-store'}).then(r => r.json()).then(m => {
+  document.getElementById('get').href = m.platforms.darwin.url;
+  document.getElementById('which').textContent = 'Version ' + m.version + '. Free. For Macs with Apple silicon.';
+}).catch(() => {});
+</script>
+</body>
+</html>
